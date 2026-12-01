@@ -1,81 +1,82 @@
 {
-  "checked": "2026-12-01T02:16:16+00:00",
+  "checked": "2026-12-01T19:32:38+00:00",
   "sources": [
     {
-      "checked": "2026-12-01T02:15:10+00:00",
+      "checked": "2026-12-01T19:31:33+00:00",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Astolav.no%2Fnyheter+%28%22Orkdal+sjukehus%22+OR+%22Orkdal+DPS%22+OR+%22BUP+Orkanger%22%29&hl=no&gl=NO&ceid=NO:no",
       "id": "stolav_news",
-      "items": 4,
+      "items": 0,
       "name": "St. Olavs hospital – nyheter",
-      "ok": true,
-      "seconds": 2.64
+      "ok": false,
+      "seconds": 2.92
     },
     {
-      "checked": "2026-12-01T02:15:40+00:00",
-      "error": "HTTPSConnectionPool(host='styreportal.helse-midt.no', port=443): Max retries exceeded with url: /1001/SitePages/Saksdokumenter.aspx?web=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='styreportal.helse-midt.no', port=443) at 0x710aca24d9d0>, 'Connection to styreportal.helse-midt.no timed out. (connect timeout=30)'))",
+      "checked": "2026-12-01T19:32:03+00:00",
+      "error": "HTTPSConnectionPool(host='styreportal.helse-midt.no', port=443): Max retries exceeded with url: /1001/SitePages/Saksdokumenter.aspx?web=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='styreportal.helse-midt.no', port=443) at 0x761a5323ce60>, 'Connection to styreportal.helse-midt.no timed out. (connect timeout=30)'))",
       "id": "stolav_board",
       "items": 0,
       "name": "St. Olavs hospital – styrepapirer",
       "ok": false,
-      "seconds": 30.23
+      "seconds": 30.34
     },
     {
-      "checked": "2026-12-01T02:15:41+00:00",
+      "checked": "2026-12-01T19:32:04+00:00",
       "id": "hmn_news",
       "items": 0,
       "name": "Helse Midt-Norge – nyheter",
       "ok": true,
-      "seconds": 0.9
+      "seconds": 1.01
     },
     {
-      "checked": "2026-12-01T02:16:12+00:00",
+      "checked": "2026-12-01T19:32:35+00:00",
       "id": "hmn_board",
       "items": 0,
       "name": "Helse Midt-Norge – styrepapirer",
       "ok": true,
-      "seconds": 30.97
+      "seconds": 30.83
     },
     {
-      "checked": "2026-12-01T02:16:13+00:00",
+      "checked": "2026-12-01T19:32:36+00:00",
       "id": "hmn_postjournal",
       "items": 0,
       "name": "Helse Midt-Norge – offentlig postjournal",
       "ok": true,
-      "seconds": 0.88
+      "seconds": 0.9
     },
     {
-      "checked": "2026-12-01T02:16:13+00:00",
+      "checked": "2026-12-01T19:32:36+00:00",
       "id": "tilsyn_helsetilsynet",
       "items": 1,
       "name": "Helsetilsynet – tilsyn",
       "ok": true,
-      "seconds": 0.29
+      "seconds": 0.32
     },
     {
-      "checked": "2026-12-01T02:16:13+00:00",
+      "checked": "2026-12-01T19:32:36+00:00",
       "id": "tilsyn_statsforvalteren",
       "items": 0,
       "name": "Statsforvalteren i Trøndelag – tilsyn og vedtak",
       "ok": true,
-      "seconds": 0.26
+      "seconds": 0.21
     },
     {
-      "checked": "2026-12-01T02:16:13+00:00",
+      "checked": "2026-12-01T19:32:37+00:00",
       "id": "ukom",
       "items": 0,
       "name": "Ukom – undersøkelser om pasientsikkerhet",
       "ok": true,
-      "seconds": 0.29
+      "seconds": 0.28
     },
     {
-      "checked": "2026-12-01T02:16:14+00:00",
+      "checked": "2026-12-01T19:32:37+00:00",
       "id": "jobs",
       "items": 0,
       "name": "Arbeidsplassen og Webcruiter – stillinger",
       "ok": true,
-      "seconds": 0.28
+      "seconds": 0.24
     },
     {
-      "checked": "2026-12-01T02:16:14+00:00",
+      "checked": "2026-12-01T19:32:37+00:00",
       "id": "doffin",
       "items": 0,
       "name": "Doffin – anskaffelser",
@@ -83,28 +84,28 @@
       "seconds": 0.31
     },
     {
-      "checked": "2026-12-01T02:16:14+00:00",
+      "checked": "2026-12-01T19:32:38+00:00",
       "id": "waiting_times",
       "items": 0,
       "name": "Helsenorge – ventetider/behandlingssted",
       "ok": true,
-      "seconds": 0.34
+      "seconds": 0.26
     },
     {
-      "checked": "2026-12-01T02:16:15+00:00",
+      "checked": "2026-12-01T19:32:38+00:00",
       "id": "npe",
       "items": 0,
       "name": "Norsk pasientskadeerstatning – statistikk",
       "ok": true,
-      "seconds": 0.95
+      "seconds": 0.64
     },
     {
-      "checked": "2026-12-01T02:16:16+00:00",
+      "checked": "2026-12-01T19:32:38+00:00",
       "id": "lio_orkland",
       "items": 3,
       "name": "Orkland kommune – legevakt og samhandling",
       "ok": true,
-      "seconds": 0.3
+      "seconds": 0.31
     }
   ]
 }
