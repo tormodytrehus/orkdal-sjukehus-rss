@@ -1,5 +1,18 @@
 [
   {
+    "discovered": "2026-12-03T18:15:24+00:00",
+    "id": "441efc5c1fbb5138c06608c3ef3fdced",
+    "matched_terms": [
+      "endringskontroll"
+    ],
+    "published": "2026-12-03T18:15:24+00:00",
+    "source": "Norsk pasientskadeerstatning – statistikk",
+    "source_id": "npe",
+    "summary": "Statistikkportal - Norsk pasientskadeerstatning Søk: Skriv inn søketekst Meny Erstatningssøker Helsepersonell Tilskuddsplikten Om NPE Start Helsepersonell Statistikk og temaartikler Statistikkportal Statistikkportal I portalen kan du finne statistikk som viser antall saker, vedtak, årsak til vedtak og årsak til svikt og utbetalinger. Skriv ut Del Sist endret: 3. desember 2026 NB: Statistikkportalen oppdateres vanligvis en gang i døgnet, men på grunn av stopp i saksbehandlingen har vi stoppet oppdateringene nå. Du kan lese mer om nedetiden her . Type statistikk Følgende statistikk vises på hver sin side: Mottatte saker Vedtak Årsak til vedtak og årsak til svikt Erstatning Du kan bla mellom si",
+    "title": "Kilden er endret: Statistikkportal",
+    "url": "https://www.npe.no/no/Helsepersonell/statistikk/statistikkportal/"
+  },
+  {
     "discovered": "2026-10-26T14:20:09+00:00",
     "id": "07865715699e08faeb55d5368301a9af",
     "matched_terms": [
