@@ -5,7 +5,7 @@
     <link>https://www.stolav.no/orkdal</link>
     <description>Automatisk overvåking av offentlige kilder om Orkdal sjukehus. Treff må verifiseres journalistisk.</description>
     <language>nb-NO</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:13:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:28:52 +0000</lastBuildDate>
     <item>
       <title>[Norsk pasientskadeerstatning – statistikk] Kilden er endret: Statistikkportal</title>
       <link>https://www.npe.no/no/Helsepersonell/statistikk/statistikkportal/</link>
@@ -45,16 +45,6 @@ Dashbord - Se alle indikatorer for din kommune eller ditt sykehus - Helsedirekto
 
 Nytenkning ved Orkdal Sjukehus avlaster luftambulansen St. Olavs hospital</description>
       <category>St. Olavs hospital – nyheter</category>
-    </item>
-    <item>
-      <title>[Orkland kommune – legevakt og samhandling] Legevakten i Orkdals-regionen (LiO) - Orkland kommune</title>
-      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlZVaDlYYW5rc1BkaXIzSDNKUmlLVS1nU0ZiVU5saWpOUG4wejdUMGMtWVJuMXZjd2FpREtLQXoxbFgxdnViX1Q4S2hIUXFNX1hKOVZOMDd1bEdfSmxKSDg0ZUtJLW1lUDNBdGdFQTAwdzJ3cFVkTC13NTVOdXBRZEVtWjd3UlZGZERpWGRobk9TYnVwQ3d3?oc=5</link>
-      <guid isPermaLink="false">dae2e0ed2af9abc9a6708dbcddc27124</guid>
-      <pubDate>Mon, 13 Apr 2026 07:00:00 +0000</pubDate>
-      <description>Treff: Legevakten, LiO
-
-Legevakten i Orkdals-regionen (LiO) Orkland kommune</description>
-      <category>Orkland kommune – legevakt og samhandling</category>
     </item>
     <item>
       <title>[St. Olavs hospital – nyheter] Nidelv DPS og Nidaros DPS sammen om ny ADHD-utredning - St. Olavs hospital</title>
@@ -125,6 +115,16 @@ Legevakt for kommunene i orkdalsregionen Orkland kommune</description>
 
 Rapport fra tilsyn med spesialisthelsetjenester til pasienter med psykisk lidelse og mulig samtidig ruslidelse ved St Olavs hospital HF Orkdal DPS poliklinikk 2017 Helsetilsynet</description>
       <category>Helsetilsynet – tilsyn</category>
+    </item>
+    <item>
+      <title>[Orkland kommune – legevakt og samhandling] Legevakten i Orkdals-regionen (LiO) - Orkland kommune</title>
+      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlZVaDlYYW5rc1BkaXIzSDNKUmlLVS1nU0ZiVU5saWpOUG4wejdUMGMtWVJuMXZjd2FpREtLQXoxbFgxdnViX1Q4S2hIUXFNX1hKOVZOMDd1bEdfSmxKSDg0ZUtJLW1lUDNBdGdFQTAwdzJ3cFVkTC13NTVOdXBRZEVtWjd3UlZGZERpWGRobk9TYnVwQ3d3?oc=5</link>
+      <guid isPermaLink="false">dae2e0ed2af9abc9a6708dbcddc27124</guid>
+      <pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
+      <description>Treff: Legevakten, LiO
+
+Legevakten i Orkdals-regionen (LiO) Orkland kommune</description>
+      <category>Orkland kommune – legevakt og samhandling</category>
     </item>
   </channel>
 </rss>
